@@ -50,4 +50,4 @@ Delete `TheLastGasStation.UltrawideFix.dll` from `BepInEx/plugins/`.
 
 This is an experimental, unofficial community modification.
 
-Developed and tested by Kingston, with AI-assisted development.
+Developed and tested by Kingston.
