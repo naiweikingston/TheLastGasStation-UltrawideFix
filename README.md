@@ -11,7 +11,7 @@ An experimental ultrawide fix for The Last Gas Station.
 
 ## Download
 
-[Download Ultrawide Fix v0.3.0](https://www.mediafire.com/file/vvoxz2ta641ir11/TheLastGasStation-UltrawideFix-0.3.0.zip/file)
+[Download Ultrawide Fix v0.3.0](https://www.mediafire.com/file/xenn7i32xr3prco/TheLastGasStation-UltrawideFix.rar/file)
 
 ## Installation
 
