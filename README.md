@@ -28,15 +28,15 @@ An experimental ultrawide fix for The Last Gas Station.
 ## Screenshots
 
 ### Singleplayer
+<img width="3439" height="1439" alt="singleplayer" src="https://github.com/user-attachments/assets/b800b10f-0350-4270-8905-e33c372a7747" />
+
 
 ### Split-screen
+<img width="3439" height="1439" alt="splitscreen" src="https://github.com/user-attachments/assets/81a25ca3-255f-4e03-b7f1-0a19740e1e7e" />
 
-### Resolution settings
 
-## Known Issues
-
-- Some background layers may display black areas.
-- The HUD remains within the original aspect ratio.
+### Gameplay(UI)
+<img width="3439" height="1439" alt="gameplay(UI)" src="https://github.com/user-attachments/assets/f014e064-2256-4a05-83f6-211485a7cc86" />
 
 ## Uninstallation
 
